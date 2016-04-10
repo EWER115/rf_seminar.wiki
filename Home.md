@@ -1,9 +1,24 @@
+## Preparing data (optional*)
+
+The data can be generated with the script [prepareData](https://github.com/user/rf_seminar/blob/master/code/prepareData.m).
+Script works only with [UCID](http://homepages.lboro.ac.uk/~cogs/datasets/ucid/ucid.html) dataset. If you want to use it on another dataset manually change the code in script [scan_directory](https://github.com/user/rf_seminar/blob/master/code/scan_directory.m).
+
+The parameters needed are:
+
+* *directory of the dataset (dir)*
+* *directory to save generated data (data)*
+* *number of training images (n_train)*
+* *vector of scales in percentage for seam carving (scales)*
+* *range for generating random scales for the test data (scale_min_max)*
+
+**_Pregenerated data can be found in data directory._*
+
 ## Description of generated data
 
 Dataset is divided (randomly) in:
 
-* train dataset (parameter: n_train)
-* test dataset (everything else)
+* *train dataset (parameter: n_train)*
+* *test dataset (everything else)*
 
 Paths to the images in each group are saved in files:
 
