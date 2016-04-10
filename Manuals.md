@@ -11,7 +11,7 @@ The parameters needed are:
 * *vector of scales in percentage for seam carving (scales)*
 * *range for generating random scales for the test data (scale_min_max)*
 
-**_Pre-generated data can be found in data directory._*
+**_Pre-generated data can be found in data directory (not yet, but soon...)._*
 
 ## Description of the generated data
 
