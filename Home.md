@@ -20,8 +20,8 @@ The data is saved as a matrix (n_images x 49) where the first column represents 
 Next the features are calculated for both datasets for every scale (parameter: scales). The data is saved
 in the following way:
 
-* _train_\<scale\>.dat
-* _test_\<scale\>.dat
+* *train_\<scale\>.dat*
+* *test_\<scale\>.dat*
 
 The data is saved as a matrix (n_images x 49) where the first column represents the labels ([labels ; features]).
 
