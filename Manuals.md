@@ -1,4 +1,4 @@
-## Preparing data (optional*)
+## Preparing the data (optional*)
 
 The data can be generated with the script [prepareData](https://github.com/user/rf_seminar/blob/master/code/prepareData.m).
 Script works only with [UCID](http://homepages.lboro.ac.uk/~cogs/datasets/ucid/ucid.html) dataset. If you want to use it on another dataset manually change the code in script [scan_directory](https://github.com/user/rf_seminar/blob/master/code/scan_directory.m).
@@ -13,7 +13,7 @@ The parameters needed are:
 
 **_Pregenerated data can be found in data directory._*
 
-## Description of generated data
+## Description of the generated data
 
 Dataset is divided (randomly) in:
 
