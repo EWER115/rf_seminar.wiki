@@ -6,7 +6,7 @@ Script works only with [UCID](http://homepages.lboro.ac.uk/~cogs/datasets/ucid/u
 The parameters needed are:
 
 * *directory of the dataset (dir)*
-* *directory to save generated data (data)*
+* *directory to save generated data (datalibsvm)*
 * *number of training images (n_train)*
 * *vector of scales in percentage for seam carving (scales)*
 * *range for generating random scales for the test data (scale_min_max)*
@@ -27,29 +27,29 @@ Paths to the images in each group are saved in files:
 
 The features are first calculated for all original images in both datasets and are saved to files:
 
-* _train_features_original.dat_
-* _test_features_original.dat_
+* _train_features_original.lsvm_
+* _test_features_original.lsvm_
 
-The data is saved as a matrix (n_images x 49) where the first column represents the labels ([labels ; features]).
+The data is saved in LIBSVM format.
 
 Next the features are calculated for both datasets for every scale (parameter: scales). The data is saved
 in the following way:
 
-* *train_\<scale\>.dat*
-* *test_\<scale\>.dat*
+* *train_\<scale\>.lsvm*
+* *test_\<scale\>.lsvm*
 
-The data is saved as a matrix (n_images x 49) where the first column represents the labels ([labels ; features]).
+The data is saved in LIBSVM format.
 
 Features on test images are also computed for a random scales between [minScale, maxScale] and are saved to file:
 
-* _test_features_random.dat_
+* _test_features_random.lsvm_
 
-The data is saved as a matrix (n_images x 50) where the first column represents the random scale selected for each image, the second column represents labels ([scales; labels ; features]).
+The data is saved in LIBSVM format.
 
 ## Loading generated data
 
-Features calculated on original train and test data can be loaded with function [loadTrainTestOriginal](https://github.com/EWER115/rf_seminar/blob/master/code/loadTrainTestOriginal.m). The loaded matrices contains labels as the first column.
+Features calculated on original train and test data can be loaded with function [loadTrainTestOriginal](https://github.com/EWER115/rf_seminar/blob/master/code/loadTrainTestOriginal.m).
 
-Features calculated on the training and testing dataset on different pre-defined scales can be loaded with the function [loadTrainTestScales](https://github.com/EWER115/rf_seminar/blob/master/code/loadTrainTestScales.m). The function returns two separate cell arrays containing feature matrices for each scale (labels as first column always).
+Features calculated on the training and testing dataset on different pre-defined scales can be loaded with the function [loadTrainTestScales](https://github.com/EWER115/rf_seminar/blob/master/code/loadTrainTestScales.m). The function returns two separate cell arrays containing feature matrices for each scale and correspoding train and test matrices with labels, each column correspoding to each cell.
 
-Features calculated on testing dataset on randomly selected scales can be loaded with function [loadTestRandom](https://github.com/EWER115/rf_seminar/blob/master/code/loadTestRandom.m). The function returns matrix with first column coresponding to labels and second to scales selected.
+Features calculated on testing dataset on randomly selected scales can be loaded with function [loadTestRandom](https://github.com/EWER115/rf_seminar/blob/master/code/loadTestRandom.m).
