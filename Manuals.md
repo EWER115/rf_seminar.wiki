@@ -1,7 +1,7 @@
 ## Preparing the data (optional*)
 
-The data can be generated with the script [prepareData](https://github.com/user/rf_seminar/blob/master/code/prepareData.m).
-Script works only with [UCID](http://homepages.lboro.ac.uk/~cogs/datasets/ucid/ucid.html) dataset. If you want to use it on another dataset manually change the code in script [scan_directory](https://github.com/user/rf_seminar/blob/master/code/scan_directory.m).
+The data can be generated with the script [prepareData](https://github.com/EWER115/rf_seminar/blob/master/code/prepareData.m).
+Script works only with [UCID](http://homepages.lboro.ac.uk/~cogs/datasets/ucid/ucid.html) dataset. If you want to use it on another dataset manually change the code in script [scan_directory](https://github.com/EWER115/rf_seminar/blob/master/code/scan_directory.m).
 
 The parameters needed are:
 
