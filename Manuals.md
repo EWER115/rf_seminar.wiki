@@ -1,4 +1,4 @@
-## Preparing the data (optional*)
+## Preparing the data*
 
 The data can be generated with the script [prepareData](https://github.com/EWER115/rf_seminar/blob/master/code/prepareData.m).
 Script works only with [UCID](http://homepages.lboro.ac.uk/~cogs/datasets/ucid/ucid.html) dataset. If you want to use it on another dataset manually change the code in script [scan_directory](https://github.com/EWER115/rf_seminar/blob/master/code/scan_directory.m).
@@ -45,3 +45,11 @@ Features on test images are also computed for a random scales between [minScale,
 * _test_features_random.dat_
 
 The data is saved as a matrix (n_images x 50) where the first column represents the random scale selected for each image, the second column represents labels ([scales; labels ; features]).
+
+## Loading generated data
+
+Features calculated on original train and test data can be loaded with function [loadTrainTestOriginal](https://github.com/EWER115/rf_seminar/blob/master/code/loadTrainTestOriginal.m). The loaded matrices contains labels as the first column.
+
+Features calculated on the training and testing dataset on different pre-defined scales can be loaded with the function [loadTrainTestScales](https://github.com/EWER115/rf_seminar/blob/master/code/loadTrainTestScales.m). The function returns two separate cell arrays containing feature matrices for each scale (labels as first column always).
+
+Features calculated on testing dataset on randomly selected scales can be loaded with function [loadTestRandom](https://github.com/EWER115/rf_seminar/blob/master/code/loadTestRandom.m). The function returns matrix with first column coresponding to labels and second to scales selected.
