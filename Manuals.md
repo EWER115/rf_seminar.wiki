@@ -44,6 +44,10 @@ Features on test images are also computed for a random scales between [minScale,
 
 * _test_features_random.lsvm_
 
+Selected scales for each test image can be found in the file:
+
+* _random_scales_*
+
 The data is saved in LIBSVM format.
 
 ## Loading generated data
