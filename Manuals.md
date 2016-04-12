@@ -46,7 +46,7 @@ Features on test images are also computed for a random scales between [minScale,
 
 Selected scales for each test image can be found in the file:
 
-* _random_scales_*
+* *random_scales*
 
 The data is saved in LIBSVM format.
 
