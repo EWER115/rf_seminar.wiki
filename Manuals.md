@@ -11,7 +11,7 @@ The parameters needed are:
 * *vector of scales in percentage for seam carving (scales)*
 * *range for generating random scales for the test data (scale_min_max)*
 
-**_Pre-generated data can be found in data directory (not yet, but soon...)._*
+**_Pre-generated data can be found in [datalibsvm](https://github.com/EWER115/rf_seminar/tree/master/datalibsvm) directory._*
 
 ## Description of the generated data
 
